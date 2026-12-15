@@ -45,6 +45,13 @@
 - "Push" means publish the specified existing commits. "Commit and push" authorizes both steps in order. Direct writes to GitHub also require explicit permission to publish.
 - Give each commit a specific title that identifies the affected feature or area and explains what changed. Add the reason or impact in the body when useful to a reviewer.
 
+## Rule 8 - Group commits by purpose and scope
+
+- Group related changes by purpose, regardless of the number of prompts, files or lines involved. Give each distinct feature or use case its own commit, even when requested together. Keep visual changes separate from functionality.
+- Combine related UI changes on one screen into a single commit. For example, several checkout refinements belong together.
+- Group minor styling changes such as shared color or shape updates across screens in one commit. For substantial layout changes, such as redesigning login and checkout or repositioning controls on both screens, create one commit per screen.
+- Give each commit a descriptive title. Follow Rule 7 for authorization and preserve the separate commits when pushing.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
