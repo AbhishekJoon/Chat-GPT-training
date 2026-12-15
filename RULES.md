@@ -18,6 +18,12 @@
 - For implementation work, report what was completed, what was tested, and anything missing or unverified. Rule 1 still governs permission to run checks.
 - End each response with a brief review and a numeric self-rating out of 10. Half points are allowed. Explain any deduction.
 
+## Rule 4 - Ask a focused question and summarize before acting
+
+- For every new request, ask at least one focused clarifying question during discussion and wait for the user's answer.
+- Use the answer to refine the prompt. Show only a short summary of the intended work for approval, then follow the refined prompt once the approvals in Rules 1 and 2 are in place.
+- During implementation, handle routine details independently. Interrupt only for important decisions or blockers that require the user's input.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
