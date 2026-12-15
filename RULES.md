@@ -12,6 +12,12 @@
 - Wait for a clear yes. That confirmation covers only the edits discussed.
 - Sol and Luna follow Rule 1 without the extra Astra confirmation.
 
+## Rule 3 - Review and rate every response
+
+- Before sending a final answer, review the full request, regardless of length. Check each requirement against what was delivered.
+- For implementation work, report what was completed, what was tested, and anything missing or unverified. Rule 1 still governs permission to run checks.
+- End each response with a brief review and a numeric self-rating out of 10. Half points are allowed. Explain any deduction.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
