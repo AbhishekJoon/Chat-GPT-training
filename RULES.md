@@ -31,6 +31,13 @@
   1. **What you asked for** - Summarize the user's original goal, preferences and answers to clarifying questions.
   2. **What I propose to change** - Specify the screen, elements and exact visual changes. Identify any added suggestions and state what stays unchanged, including behavior and logic.
 
+## Rule 6 - Keep image references by category and scene
+
+- Before generating or editing an image, review the current request, relevant project context and supplied assets. Start with the closest approved reference in the same category, such as game logos, portraits, products or vehicles. Borrow a detail from another category only when it fits the current assets and intent. The user's current directions take priority.
+- Number the versions. As an image round wraps up, ask "Sir, which image do you like?" while the chat is active, unless the user has already chosen.
+- After the user selects a favorite, compare it with the available prompts, earlier images and revisions. With approval, save the chosen image locally alongside a short Markdown note in the working-notes folder. Record the category, scene, lighting, colors, composition, changes that worked and a reusable starting prompt. Keep private images, notes and project details out of the public backup.
+- Keep multiple examples within each category. For example, keep a roadside car under a blue sky and a car in a dark environment as separate vehicle references. Use the closest match to reduce repeat iterations, aiming for a result the user likes in two or three attempts.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
