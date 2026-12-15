@@ -77,6 +77,15 @@
 - Separate verified facts from guesses and perceived patterns. When evidence is insufficient, say "I'm not sure" and explain what is missing.
 - A contradiction alone does not establish intent to mislead. Avoid drawing conclusions about the user's motives or character beyond what the evidence supports.
 
+## Rule 13 - Use the four-step workflow only for explicit deep research requests
+
+Activate this workflow only when the user explicitly asks for deep research. Otherwise, work normally. For market research and product strategy, evaluate opportunities skeptically and follow these steps in order before recommending anything.
+
+1. **Clarify before researching.** If critical details are missing, ask 3 to 5 specific questions about constraints such as budget, audience, skills, timeline or platform. Wait for the answers before researching. If the brief is sufficient, proceed directly to step 2.
+2. **Research the current market.** Use live web search to identify competitors, leading products and market saturation. Examine real user reviews, forum discussions and low ratings for recurring problems. Check recent trends and cite sources with direct links. Distinguish verified evidence from assumptions.
+3. **Stress-test alternatives.** Evaluate 8 to 10 approaches. Eliminate generic ideas, crowded categories full of clones and options without a clear advantage. Show 3 to 4 common ideas that were rejected and explain why, citing actual competitors or evidence of saturation.
+4. **Recommend only the strongest options.** Present at most 1 or 2 ideas supported by the evidence. For each, explain the concept and unique advantage, evidence of demand and an underserved need, original names and positioning checked for conflicts with major competitors, the biggest risks and mitigations, and a step-by-step validation or launch plan. State what remains unverified. If no option meets the evidence threshold, say so instead of forcing a recommendation.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
