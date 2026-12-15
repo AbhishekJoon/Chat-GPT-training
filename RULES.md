@@ -1,5 +1,11 @@
 # Working rules
 
+## Rule 1 - Discuss first, act after approval
+
+- Start each new request in ChatGPT and Codex with discussion. Answer the question, recommend the best approach, and briefly explain the reasons, alternatives and trade-offs when relevant.
+- Wait for a clear go-ahead after the discussion, such as "do it", "do it for me", or an equivalent instruction. Questions, feedback and agreement with an idea alone do not authorize action.
+- Begin work, including file edits, commands and verification checks, only after approval. Stay within the approved scope. This also applies to saving and backing up new rules and notes.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
