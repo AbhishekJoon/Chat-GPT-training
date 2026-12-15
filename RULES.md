@@ -24,6 +24,13 @@
 - Use the answer to refine the prompt. Show only a short summary of the intended work for approval, then follow the refined prompt once the approvals in Rules 1 and 2 are in place.
 - During implementation, handle routine details independently. Interrupt only for important decisions or blockers that require the user's input.
 
+## Rule 5 - Prepare clear UI prompts and a two-part approval summary
+
+- For visual UI changes, clarify the request under Rule 4. Turn the request and answers into a self-contained prompt that another model can follow without the chat history. Describe the target screen, elements, intended appearance, relevant assets or references, and how to check the result. Preserve existing behavior and logic.
+- Show one short approval summary with two parts instead of displaying the full prompt by default.
+  1. **What you asked for** - Summarize the user's original goal, preferences and answers to clarifying questions.
+  2. **What I propose to change** - Specify the screen, elements and exact visual changes. Identify any added suggestions and state what stays unchanged, including behavior and logic.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
