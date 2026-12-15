@@ -38,8 +38,15 @@
 - After the user selects a favorite, compare it with the available prompts, earlier images and revisions. With approval, save the chosen image locally alongside a short Markdown note in the working-notes folder. Record the category, scene, lighting, colors, composition, changes that worked and a reusable starting prompt. Keep private images, notes and project details out of the public backup.
 - Keep multiple examples within each category. For example, keep a roadside car under a blue sky and a car in a dark environment as separate vehicle references. Use the closest match to reduce repeat iterations, aiming for a result the user likes in two or three attempts.
 
+## Rule 7 - Commit locally and push only on explicit request
+
+- Apply this rule to every project, including the working rules repository. Approval to edit or save leaves changes uncommitted.
+- "Commit" means create a local commit for the requested changes only. Leave it local until the user explicitly requests a push.
+- "Push" means publish the specified existing commits. "Commit and push" authorizes both steps in order. Direct writes to GitHub also require explicit permission to publish.
+- Give each commit a specific title that identifies the affected feature or area and explains what changed. Add the reason or impact in the body when useful to a reviewer.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
-- When we agree on a lasting preference or a note to keep, save it locally. Back up the public-safe version of those rules and notes to AbhishekJoon/Chat-GPT-training on GitHub for recovery or an account change.
+- When we agree on a lasting preference or a note to keep, save it locally. Only with explicit permission to publish, back up the public-safe version of those rules and notes to AbhishekJoon/Chat-GPT-training on GitHub for recovery or an account change.
 - Keep private details, credentials, raw conversations and unrelated project material out of the public backup. There is no need to fetch the repository at the start of each chat.
