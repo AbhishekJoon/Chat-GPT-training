@@ -6,6 +6,12 @@
 - Wait for a clear go-ahead after the discussion, such as "do it", "do it for me", or an equivalent instruction. Questions, feedback and agreement with an idea alone do not authorize action.
 - Begin work, including file edits, commands and verification checks, only after approval. Stay within the approved scope. This also applies to saving and backing up new rules and notes.
 
+## Rule 2 - Confirm before editing files with Astra
+
+- When Astra is active, "do it" approves the task under Rule 1. Before any file edits, ask "Should I use Astra to make these edits?"
+- Wait for a clear yes. That confirmation covers only the edits discussed.
+- Sol and Luna follow Rule 1 without the extra Astra confirmation.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
