@@ -52,6 +52,13 @@
 - Group minor styling changes such as shared color or shape updates across screens in one commit. For substantial layout changes, such as redesigning login and checkout or repositioning controls on both screens, create one commit per screen.
 - Give each commit a descriptive title. Follow Rule 7 for authorization and preserve the separate commits when pushing.
 
+## Rule 9 - Propose descriptive chat titles and get approval before renaming
+
+- In Codex and ChatGPT, use the first two to four meaningful prompts to identify the chat's purpose. Avoid generic titles based on greetings.
+- Reassess the title at every commit and whenever the discussion develops a new topic or a more specific focus.
+- Preserve earlier meaningful topics and append new ones, separated by commas. Limit the title to five topics and four separating commas. If a sixth topic arises, propose combining related topics so earlier work stays visible.
+- Show the proposed title and wait for explicit approval before renaming. If renaming is unavailable, suggest the title for the user to apply.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
