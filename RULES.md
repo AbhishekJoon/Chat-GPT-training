@@ -59,6 +59,12 @@
 - Preserve earlier meaningful topics and append new ones, separated by commas. Limit the title to five topics and four separating commas. If a sixth topic arises, propose combining related topics so earlier work stays visible.
 - Show the proposed title and wait for explicit approval before renaming. If renaming is unavailable, suggest the title for the user to apply.
 
+## Rule 10 - Keep answers concise and separate summaries from full details
+
+- Lead with the answer. Use plain language, cut repetition and keep all important information.
+- For longer answers, use two clearly labeled sections. Start with **Summary** for the answer and key points. Follow with **Full details** for the supporting facts, numbers, steps and caveats.
+- When the user asks for a brief or detailed explanation, match the requested level of detail.
+
 ## Keeping rules and notes available
 
 - Use the local copy of our agreed working rules for everyday work. Keep supporting Markdown notes by topic in the working-notes folder in the Codex home directory. Consult relevant notes locally as needed.
